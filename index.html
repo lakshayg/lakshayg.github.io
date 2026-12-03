@@ -20,7 +20,6 @@
     <link rel="me" href="https://stackexchange.com/users/3638699/lakshayg">
     <link rel="me" href="https://openreview.net/profile?id=~Lakshay_Garg1">
     <link rel="me" href="https://scholar.google.com/citations?user=Fika-iQAAAAJ">
-    <link rel="me" href="https://mastodon.social/@lakshayg">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
@@ -33,252 +32,157 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "ProfilePage",
-        "dateCreated": "2026-10-17T23:45:22Z",
-        "primaryImageOfPage": "https://lakshayg.com/me.avif",
-        "mainEntity": {
-          "@type": "Person",
-          "@id": "https://lakshayg.com/#person",
-          "name": "Lakshay Garg",
-          "alternateName": "lakshayg",
-          "url": "https://lakshayg.com/",
-          "email": "lakshayg@protonmail.com",
-          "image": "https://lakshayg.com/me.avif",
-          "identifier": [
-            {
-              "@type": "PropertyValue",
-              "propertyID": "ORCID",
-              "value": "0000-0002-4127-7263",
-              "url": "https://orcid.org/0000-0002-4127-7263"
-            },
-            {
-              "@type": "PropertyValue",
-              "propertyID": "Google Scholar",
-              "value": "Fika-iQAAAAJ",
-              "url": "https://scholar.google.com/citations?user=Fika-iQAAAAJ"
-            },
-            {
-              "@type": "PropertyValue",
-              "propertyID": "OpenReview",
-              "value": "~Lakshay_Garg1",
-              "url": "https://openreview.net/profile?id=~Lakshay_Garg1"
-            }
-          ],
-          "worksFor": {
-            "@type": "OrganizationRole",
-            "roleName": "Senior Software Engineer",
-            "startDate": "2025-08",
-            "worksFor": {
-              "@type": "Organization",
-              "name": "NVIDIA",
-              "url": "https://www.nvidia.com",
-              "department": {
-                "@type": "Organization",
-                "name": "Deep Learning Frameworks - PyTorch"
-              }
-            }
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://lakshayg.com/",
+            "dateCreated": "2026-10-17T23:45:22Z",
+            "primaryImageOfPage": "https://lakshayg.com/me.avif",
+            "mainEntity": {"@id": "https://lakshayg.com/#person"}
           },
-          "alumniOf": [
-            {
+          {
+            "@type": "Person",
+            "@id": "https://lakshayg.com/#person",
+            "name": "Lakshay Garg",
+            "alternateName": "lakshayg",
+            "url": "https://lakshayg.com/",
+            "email": "lakshayg@protonmail.com",
+            "image": "https://lakshayg.com/me.avif",
+            "identifier": [
+              {
+                "@type": "PropertyValue",
+                "propertyID": "ORCID",
+                "value": "0000-0002-4127-7263",
+                "url": "https://orcid.org/0000-0002-4127-7263"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "Google Scholar",
+                "value": "Fika-iQAAAAJ",
+                "url": "https://scholar.google.com/citations?user=Fika-iQAAAAJ"
+              },
+              {
+                "@type": "PropertyValue",
+                "propertyID": "OpenReview",
+                "value": "~Lakshay_Garg1",
+                "url": "https://openreview.net/profile?id=~Lakshay_Garg1"
+              }
+            ],
+            "worksFor": {
               "@type": "OrganizationRole",
               "roleName": "Senior Software Engineer",
-              "startDate": "2023-08",
-              "endDate": "2025-08",
-              "alumniOf": {
+              "startDate": "2025-08",
+              "worksFor": {
                 "@type": "Organization",
-                "name": "NVIDIA",
-                "url": "https://www.nvidia.com",
-                "department": {
-                  "@type": "Organization",
-                  "name": "Autonomous Vehicle Frameworks"
-                }
+                "name": "Deep Learning Frameworks - PyTorch",
+                "parentOrganization": {"@id": "https://lakshayg.com/#nvidia"}
               }
             },
-            {
-              "@type": "OrganizationRole",
-              "roleName": "Software Engineer",
-              "startDate": "2019-01",
-              "endDate": "2023-08",
-              "alumniOf": {
-                "@type": "Organization",
-                "name": "Zoox",
-                "url": "https://zoox.com",
-                "department": {
+            "alumniOf": [
+              {
+                "@type": "OrganizationRole",
+                "roleName": "Senior Software Engineer",
+                "startDate": "2023-08",
+                "endDate": "2025-08",
+                "alumniOf": {
                   "@type": "Organization",
-                  "name": "Motion Planning and Control"
+                  "name": "Autonomous Vehicle Frameworks",
+                  "parentOrganization": {"@id": "https://lakshayg.com/#nvidia"}
                 }
-              }
-            },
-            {
-              "@type": "OrganizationRole",
-              "roleName": "B.Tech., Electrical Engineering",
-              "startDate": "2013",
-              "endDate": "2017",
-              "alumniOf": {
-                "@type": "EducationalOrganization",
-                "name": "Indian Institute of Technology Kanpur",
-                "url": "https://www.iitk.ac.in",
-                "sameAs": [
-                  "https://www.wikidata.org/wiki/Q782682",
-                  "https://en.wikipedia.org/wiki/IIT_Kanpur"
-                ],
-                "department": {
+              },
+              {
+                "@type": "OrganizationRole",
+                "roleName": "Software Engineer",
+                "startDate": "2019-01",
+                "endDate": "2023-08",
+                "alumniOf": {
+                  "@type": "Organization",
+                  "name": "Motion Planning and Control",
+                  "parentOrganization": {"@id": "https://lakshayg.com/#zoox"}
+                }
+              },
+              {
+                "@type": "OrganizationRole",
+                "roleName": "B.Tech., Electrical Engineering",
+                "startDate": "2013",
+                "endDate": "2017",
+                "alumniOf": {
                   "@type": "Organization",
                   "name": "Department of Electrical Engineering",
-                  "url": "https://www.iitk.ac.in/ee/"
+                  "url": "https://www.iitk.ac.in/ee/",
+                  "parentOrganization": {"@id": "https://lakshayg.com/#iitk"}
                 }
               }
-            }
-          ],
-          "memberOf": {
-            "@type": "Organization",
-            "name": "ISO C++ Standards Committee",
-            "alternateName": [
-              "WG21",
-              "ISO/IEC JTC 1/SC 22/WG 21",
-              "C++ Standards Committee"
             ],
+            "memberOf": {"@id": "https://lakshayg.com/#wg21"},
+            "sameAs": [
+              "https://x.com/lakshayg_",
+              "https://github.com/lakshayg",
+              "https://youtube.com/@lakshayg",
+              "https://linkedin.com/in/lakshayg",
+              "https://mastodon.social/@lakshayg",
+              "https://orcid.org/0000-0002-4127-7263",
+              "https://bsky.app/profile/lakshayg.com",
+              "https://stackoverflow.com/users/lakshayg",
+              "https://www.lens.org/lens/profile/525113176",
+              "https://stackexchange.com/users/3638699/lakshayg",
+              "https://openreview.net/profile?id=~Lakshay_Garg1",
+              "https://scholar.google.com/citations?user=Fika-iQAAAAJ"
+            ],
+            "knowsAbout": [
+              {"@id": "https://lakshayg.com/#pytorch"},
+              "C++",
+              "SIMD",
+              "Python",
+              "CUDA",
+              "LLVM BOLT",
+              "Computer Architecture",
+              "Operating Systems",
+              "Autonomous Vehicles",
+              "Machine Learning",
+              "Constraint Solving",
+              "Numerical Algorithms",
+              "Performance Engineering",
+              "High-Performance Computing"
+            ]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://lakshayg.com/#nvidia",
+            "name": "NVIDIA",
+            "url": "https://www.nvidia.com",
+            "sameAs": "https://www.wikidata.org/wiki/Q182477"
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://lakshayg.com/#zoox",
+            "name": "Zoox",
+            "url": "https://zoox.com",
+            "sameAs": "https://www.wikidata.org/wiki/Q65121026"
+          },
+          {
+            "@type": "EducationalOrganization",
+            "@id": "https://lakshayg.com/#iitk",
+            "name": "Indian Institute of Technology Kanpur",
+            "url": "https://www.iitk.ac.in",
+            "sameAs": ["https://www.wikidata.org/wiki/Q782682", "https://en.wikipedia.org/wiki/IIT_Kanpur"]
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://lakshayg.com/#wg21",
+            "name": "ISO C++ Standards Committee",
+            "alternateName": ["WG21", "ISO/IEC JTC 1/SC 22/WG 21", "C++ Standards Committee"],
             "url": "https://isocpp.org/std/the-committee",
             "sameAs": "https://www.open-std.org/jtc1/sc22/wg21/"
           },
-          "sameAs": [
-            "https://x.com/lakshayg_",
-            "https://github.com/lakshayg",
-            "https://youtube.com/@lakshayg",
-            "https://linkedin.com/in/lakshayg",
-            "https://mastodon.social/@lakshayg",
-            "https://orcid.org/0000-0002-4127-7263",
-            "https://bsky.app/profile/lakshayg.com",
-            "https://stackoverflow.com/users/lakshayg",
-            "https://www.lens.org/lens/profile/525113176",
-            "https://stackexchange.com/users/3638699/lakshayg",
-            "https://openreview.net/profile?id=~Lakshay_Garg1",
-            "https://scholar.google.com/citations?user=Fika-iQAAAAJ"
-          ],
-          "knowsAbout": [
-            {
-              "@type": "SoftwareApplication",
-              "@id": "https://www.wikidata.org/wiki/Q47509047",
-              "name": "PyTorch",
-              "url": "https://pytorch.org",
-              "applicationCategory": "deep learning framework",
-              "operatingSystem": "Linux",
-              "sameAs": [
-                "https://en.wikipedia.org/wiki/PyTorch",
-                "https://github.com/pytorch/pytorch"
-              ]
-            },
-            "C++",
-            "SIMD",
-            "Python",
-            "CUDA",
-            "LLVM BOLT",
-            "Computer Architecture",
-            "Operating Systems",
-            "Autonomous Vehicles",
-            "Machine Learning",
-            "Constraint Solving",
-            "Numerical Algorithms",
-            "Performance Engineering",
-            "High-Performance Computing"
-          ],
-          "performerIn": { "@id": "https://lakshayg.com/#pytorch-associate-training-2026" },
-          "subjectOf": [
-            { "@id": "https://www.flickr.com/photos/197037482@N07/55600638116/" },
-            { "@id": "https://www.flickr.com/photos/197037482@N07/55601040275/" }
-          ]
-        }
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
           {
-            "@type": "Organization",
-            "@id": "https://www.wikidata.org/wiki/Q120847752",
-            "name": "PyTorch Foundation",
-            "url": "https://pytorch.org/foundation",
-            "sameAs": [
-              "https://pytorch.org",
-              "https://www.linkedin.com/company/pytorch"
-            ]
-          },
-          {
-            "@type": "Event",
-            "@id": "https://lakshayg.com/#pytorch-associate-training-2026",
-            "name": "PyTorch Associate Training",
-            "description": "Full-day, in-person, instructor-led training preparing participants for the PyTorch Certified Associate (PTCA) exam, at PyTorch Conference North America 2026.",
-            "startDate": "2026-10-19T09:00:00-07:00",
-            "endDate": "2026-10-19T17:00:00-07:00",
-            "eventStatus": "https://schema.org/EventCompleted",
-            "url": "https://events.linuxfoundation.org/pytorch-conference-north-america/features-add-ons/training/",
-            "location": {
-              "@type": "Place",
-              "name": "San Jose Convention Center, Room 210D",
-              "address": { "@type": "PostalAddress", "addressLocality": "San Jose", "addressRegion": "CA", "addressCountry": "US" }
-            },
-            "organizer": { "@id": "https://www.wikidata.org/wiki/Q120847752" },
-            "performer": [
-              { "@type": "Person", "name": "Faradawn Yang", "description": "Lead trainer" },
-              { "@type": "Person", "name": "Allison Ding", "description": "Assistant trainer" },
-              { "@type": "Person", "name": "Krishna Kalyan", "description": "Assistant trainer" },
-              { "@type": "Person", "name": "Santosh Bahir", "description": "Assistant trainer" },
-              { "@type": "Person", "name": "Ian Wang", "description": "Assistant trainer" },
-              { "@id": "https://lakshayg.com/#person", "description": "Assistant trainer" }
-            ],
-            "image": [
-              "https://live.staticflickr.com/65535/55600638116_fcd1f7b3d9_b.jpg",
-              "https://live.staticflickr.com/65535/55601040275_6c1bb502ac_b.jpg"
-            ],
-            "sameAs": [
-              "https://pytorch.org/blog/pytorch-conference-north-america-2026-accelerating-open-intelligence-together/",
-              "https://www.youtube.com/watch?v=Wc32V8obgpE"
-            ]
-          },
-          {
-            "@type": "ImageObject",
-            "@id": "https://www.flickr.com/photos/197037482@N07/55600638116/",
-            "name": "Lakshay Garg teaching PyTorch Associate Training, PyTorch Conference North America 2026",
-            "url": "https://www.flickr.com/photos/197037482@N07/55600638116/",
-            "contentUrl": "https://live.staticflickr.com/65535/55600638116_fcd1f7b3d9_b.jpg",
-            "author": { "@id": "https://www.wikidata.org/wiki/Q120847752" },
-            "copyrightHolder": { "@id": "https://www.wikidata.org/wiki/Q120847752" },
-            "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-            "about": { "@id": "https://lakshayg.com/#person" },
-            "dateCreated": "2026-10-19"
-          },
-          {
-            "@type": "ImageObject",
-            "@id": "https://www.flickr.com/photos/197037482@N07/55601040275/",
-            "name": "Lakshay Garg teaching PyTorch Associate Training, PyTorch Conference North America 2026",
-            "url": "https://www.flickr.com/photos/197037482@N07/55601040275/",
-            "contentUrl": "https://live.staticflickr.com/65535/55601040275_6c1bb502ac_b.jpg",
-            "author": { "@id": "https://www.wikidata.org/wiki/Q120847752" },
-            "copyrightHolder": { "@id": "https://www.wikidata.org/wiki/Q120847752" },
-            "license": "https://creativecommons.org/licenses/by-nc/4.0/",
-            "about": { "@id": "https://lakshayg.com/#person" },
-            "dateCreated": "2026-10-19"
-          },
-          {
-            "@type": "SocialMediaPosting",
-            "name": "PyTorch Associate Training — thank-you to the teaching staff",
-            "url": "https://x.com/PyTorch/status/2115141577962082635",
-            "datePublished": "2026-10-27",
-            "author": { "@type": "Organization", "name": "PyTorch", "url": "https://pytorch.org" },
-            "about": { "@id": "https://lakshayg.com/#pytorch-associate-training-2026" }
-          },
-          {
-            "@type": "BlogPosting",
-            "@id": "https://pytorch.org/blog/pytorch-2-15-release-blog/",
-            "headline": "PyTorch 2.15 Release Blog",
-            "datePublished": "2026-10-28",
-            "url": "https://pytorch.org/blog/pytorch-2-15-release-blog/",
-            "publisher": { "@id": "https://www.wikidata.org/wiki/Q120847752" },
-            "mentions": [
-              { "@id": "https://lakshayg.com/#person" },
-              { "@id": "https://github.com/pytorch/pytorch/pull/186245" }
-            ]
+            "@type": "SoftwareApplication",
+            "@id": "https://lakshayg.com/#pytorch",
+            "name": "PyTorch",
+            "url": "https://pytorch.org",
+            "applicationCategory": "deep learning framework",
+            "operatingSystem": "Linux",
+            "sameAs": ["https://www.wikidata.org/wiki/Q47509047", "https://en.wikipedia.org/wiki/PyTorch", "https://github.com/pytorch/pytorch"]
           }
         ]
       }
