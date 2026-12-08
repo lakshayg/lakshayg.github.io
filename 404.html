@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>404 &sdot; Page not found</title>
+  </head>
+  <body>
+    <main>
+      <h1>404 &sdot; Page not found</h1>
+      <p hidden>The compiler optimized this page away.</p>
+      <p hidden>This URL is out of bounds.</p>
+      <p hidden>Undefined behavior. 404 is one possible outcome.</p>
+      <p hidden>All that speculation, and still a cache miss.</p>
+      <p><a href="/">&larr; Home</a></p>
+    </main>
+    <script>
+      const lines = document.querySelectorAll("main > p[hidden]");
+      const selectedIndex = Math.floor(Math.random() * lines.length);
+      lines[selectedIndex].hidden = false;
+    </script>
+  </body>
+</html>
